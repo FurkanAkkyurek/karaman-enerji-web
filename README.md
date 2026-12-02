@@ -1,13 +1,11 @@
 # Karaman Enerji — Web Sitesi
 
-karamanenerji.com.tr için yeni web sitesi (ön yayın / statik sürüm).
+Canlı: https://furkanakkyurek.github.io/karaman-enerji-web/
 
-- `index.html` – ana sayfa
-- `assets/style.css` – stiller ve animasyonlar
-- `assets/main.js` – hero slider, sayaçlar, kaydırınca belirme, dil seçici
-- `assets/img`, `assets/logos` – görseller ve marka logoları
+- `index.html` – üretilmiş sayfa (elle düzenlemeyin; `python3 tools/build.py` ile üretilir)
+- `tools/design/` – tasarım paketi (bölüm bileşenleri: masaüstü, mobil, açık tema)
+- `tools/build.py` – bileşenleri tek sayfada birleştirir, header'a tema düğmesi ve açık/kapalı rozeti ekler
+- `assets/rt.js` – bileşen çalışma motoru
+- `assets/ke/ke.js`, `ke.css` – Volti asistanı, buton bağlantıları (WhatsApp, arama, yol tarifi), tema, mobil menü, imleç izi
 
-## Notlar
-- Planlanan: Laravel altyapısı, 5 dil (TR, EN, AR, DE, RU), ürün kataloğu + teklif formu, admin panel.
-- Magnific (Freepik) ücretsiz lisanslı fotoğraflar kaynak belirtmeyi gerektirir (foto-pano, foto-tablet, foto-sigorta, foto-led).
-- [YIL] gibi köşeli parantezli alanlar firmadan teyit bekliyor.
+Teyit bekleyenler: WhatsApp hattı (şu an 0338 212 22 22), katalog sayfa/boyut bilgileri.
