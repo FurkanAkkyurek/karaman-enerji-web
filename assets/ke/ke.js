@@ -47,21 +47,21 @@
      VOLTI
      ===================================================================== */
   const P = {
-    kablo: { ad: 'Kablo & İletken', img: 'kat-kablo.svg', ornek: 'NYM, NYY, H07RN-F, NYA, data ve kontrol kabloları', marka: 'Cable Ako, Mekas, Raychem', soru: 'Kesit ve uzunluk (örn. 3x2,5 – 100 m) yazarsan hızlıca fiyatlarız.',
+    kablo: { ad: 'Kablo & İletken', img: 'kat-kablo.jpg', ornek: 'NYM, NYY, H07RN-F, NYA, data ve kontrol kabloları', marka: 'Cable Ako, Mekas, Raychem', soru: 'Kesit ve uzunluk (örn. 3x2,5 – 100 m) yazarsan hızlıca fiyatlarız.',
       oneri: [['NYM 3×2,5 · iç tesisat', 'Sıva altı/üstü, kuru mekân'], ['H07RN-F 3G2,5 · dış mekân', 'Esnek, kauçuk, dayanıklı'], ['NYY 4×16 · yer altı', 'Enerji dağıtımı, toprak altı']] },
-    salt: { ad: 'Şalt & Koruma', img: 'kat-salt.svg', ornek: 'otomatik sigorta, kaçak akım rölesi, kontaktör, kompakt şalter, parafudr', marka: 'LS Electric, Himel, Schneider Electric, Tense, Entes', soru: 'Akım değeri ve kutup sayısı (örn. 16A 3 kutup) yeterli.',
+    salt: { ad: 'Şalt & Koruma', img: 'kat-salt.jpg', ornek: 'otomatik sigorta, kaçak akım rölesi, kontaktör, kompakt şalter, parafudr', marka: 'LS Electric, Himel, Schneider Electric, Tense, Entes', soru: 'Akım değeri ve kutup sayısı (örn. 16A 3 kutup) yeterli.',
       oneri: [['Otomatik sigorta (W otomat)', 'Hat ve cihaz koruması'], ['Kaçak akım rölesi 30 mA', 'Can güvenliği'], ['Kontaktör', 'Motor ve yük kontrolü']] },
-    endustriyel: { ad: 'Endüstriyel Aydınlatma', img: 'kat-endustriyel.svg', ornek: 'high bay, projektör, lineer LED, etanj armatür', marka: 'GOYA, Inoled, Pelsan', soru: 'Alan ölçüsü ve tavan yüksekliğini yazarsan doğru armatürü öneririz.',
+    endustriyel: { ad: 'Endüstriyel Aydınlatma', img: 'kat-endustriyel.jpg', ornek: 'high bay, projektör, lineer LED, etanj armatür', marka: 'GOYA, Inoled, Pelsan', soru: 'Alan ölçüsü ve tavan yüksekliğini yazarsan doğru armatürü öneririz.',
       oneri: [['LED high bay 150W', 'Depo ve fabrika tavanı'], ['LED projektör', 'Dış cephe ve saha'], ['Etanj armatür IP65', 'Nemli ve tozlu alanlar']] },
-    dekoratif: { ad: 'Dekoratif Aydınlatma', img: 'kat-dekoratif.svg', ornek: 'ray spot, sarkıt, sıva altı/üstü spot, LED panel', marka: 'GOYA, Pelsan, Inoled', soru: 'Mekân türü ve renk sıcaklığı tercihin var mı?',
+    dekoratif: { ad: 'Dekoratif Aydınlatma', img: 'kat-dekoratif.jpg', ornek: 'ray spot, sarkıt, sıva altı/üstü spot, LED panel', marka: 'GOYA, Pelsan, Inoled', soru: 'Mekân türü ve renk sıcaklığı tercihin var mı?',
       oneri: [['Ray spot', 'Mağaza ve vitrin'], ['LED panel 60×60', 'Ofis tavanı'], ['Sarkıt armatür', 'Restoran ve kafe']] },
-    pano: { ad: 'Pano & Kutu', img: 'foto-sigorta.svg', ornek: 'dağıtım panosu, sıva altı/üstü otomat kutusu, buat, ABS pano', marka: 'Çetinkaya Pano, CET-SAN, EAE', soru: 'Kaç modül / sigorta yeri lazım?',
+    pano: { ad: 'Pano & Kutu', img: 'foto-sigorta.jpg', ornek: 'dağıtım panosu, sıva altı/üstü otomat kutusu, buat, ABS pano', marka: 'Çetinkaya Pano, CET-SAN, EAE', soru: 'Kaç modül / sigorta yeri lazım?',
       oneri: [['Sıva altı otomat kutusu', 'Daire ve ofis'], ['Dağıtım panosu', 'İşyeri ve sanayi'], ['Buat / bağlantı kutusu', 'Tesisat ekleri']] },
-    priz: { ad: 'Priz & Anahtar', img: 'kat-priz.svg', ornek: 'anahtar-priz serileri, CEE endüstriyel fiş-priz, döşeme altı ve masa üstü priz kutuları', marka: 'EAE, Mutlusan, Bemis', soru: 'Renk/seri ve adet yazman yeterli.',
+    priz: { ad: 'Priz & Anahtar', img: 'kat-priz.jpg', ornek: 'anahtar-priz serileri, CEE endüstriyel fiş-priz, döşeme altı ve masa üstü priz kutuları', marka: 'EAE, Mutlusan, Bemis', soru: 'Renk/seri ve adet yazman yeterli.',
       oneri: [['Anahtar-priz serisi', 'Ev ve ofis'], ['CEE endüstriyel priz', 'Atölye ve şantiye'], ['Döşeme altı priz kutusu', 'Modern ofisler']] },
-    olcu: { ad: 'Ölçü & Enerji Analizi', img: 'kat-olcu.svg', ornek: 'enerji analizörü, reaktif güç rölesi, multimetre, pens ampermetre', marka: 'Entes, Tense, LS Electric', soru: 'Hangi ölçümü yapacaksın?',
+    olcu: { ad: 'Ölçü & Enerji Analizi', img: 'kat-olcu.jpg', ornek: 'enerji analizörü, reaktif güç rölesi, multimetre, pens ampermetre', marka: 'Entes, Tense, LS Electric', soru: 'Hangi ölçümü yapacaksın?',
       oneri: [['Enerji analizörü', 'Pano tipi ölçüm'], ['Reaktif güç rölesi', 'Kompanzasyon'], ['Pens ampermetre', 'Saha ölçümü']] },
-    busbar: { ad: 'Kablo Kanalı & Busbar', img: 'kat-tava.svg', ornek: 'kablo tavası, kablo kanalı, E-Line busbar sistemleri', marka: 'EAE, Reçber', soru: 'Metraj ve akım değerini yazarsan teklif hazırlarız.',
+    busbar: { ad: 'Kablo Kanalı & Busbar', img: 'kat-tava.jpg', ornek: 'kablo tavası, kablo kanalı, E-Line busbar sistemleri', marka: 'EAE, Reçber', soru: 'Metraj ve akım değerini yazarsan teklif hazırlarız.',
       oneri: [['Kablo tavası', 'Fabrika ve tesis'], ['Kablo kanalı', 'Duvar üstü tesisat'], ['E-Line busbar', 'Yüksek akım dağıtımı']] }
   };
   const CAT_NAMES = Object.keys(P).map((k) => [k, norm(P[k].ad)]);
